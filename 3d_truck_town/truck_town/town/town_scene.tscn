@@ -1,7 +1,7 @@
-[gd_scene load_steps=38 format=3 uid="uid://d0ygmqpylq0wy"]
+[gd_scene format=3 uid="uid://d0ygmqpylq0wy"]
 
 [ext_resource type="PackedScene" uid="uid://dfdgytsvtqxwv" path="res://town/truck_town.glb" id="1_x0dmm"]
-[ext_resource type="Script" path="res://spedometer.gd" id="2"]
+[ext_resource type="Script" uid="uid://dlaga5p2upq4b" path="res://spedometer.gd" id="2"]
 [ext_resource type="Texture2D" uid="uid://b2g4dq0w72e68" path="res://town/materials/grass.webp" id="4_cymw0"]
 [ext_resource type="Material" uid="uid://bdjiubscxkdn6" path="res://town/materials/cement.tres" id="5_83ty7"]
 
@@ -18,7 +18,6 @@ sky = SubResource("Sky_1gf0c")
 tonemap_mode = 2
 tonemap_white = 6.0
 glow_intensity = 0.5
-glow_blend_mode = 1
 fog_enabled = true
 fog_light_color = Color(0.62, 0.6014, 0.6014, 1)
 fog_density = 0.0015
@@ -80,10 +79,10 @@ data = PackedVector3Array(-995, 0.5, 47.017, 995, 0.5, 47.017, -995, -0.5, 47.01
 
 [sub_resource type="Curve3D" id="Curve3D_6vskq"]
 _data = {
-"points": PackedVector3Array(0.543398, -0.103395, 1.65241, -0.543398, 0.103395, -1.65241, 3.28336, 5.28308, -55.2298, -0.833012, -0.217682, 2.2701, 0.833012, 0.217682, -2.2701, 3.56751, 6.35417, -60.6377, -0.0791855, 0.892603, 1.8625, 0.0791855, -0.892603, -1.8625, 5.02051, 4.0616, -66.9724, -0.149003, 0.23034, 1.52293, 0.149003, -0.23034, -1.52293, 5.94106, 1.27618, -73.7061, 0.152164, 0.0198116, 0.82222, -0.152164, -0.0198116, -0.82222, 6.24068, 1.29284, -81.1135, 0.709167, -0.00765228, 0.797897, -0.709167, 0.00765228, -0.797897, 1.66464, 0.49591, -92.5504, 1.86497, 0.492211, 1.35976, -1.86497, -0.492211, -1.35976, -5.43053, -0.176876, -98.7249, 3.65234, 0.403153, 0.595093, -3.65234, -0.403153, -0.595093, -14.2107, -2.83686, -102.669, 2.41666, 0.162499, -0.433556, -2.41666, -0.162499, 0.433556, -23.5045, -3.81825, -104.349, 2.69847, 0.0319109, -1.39461, -2.69847, -0.0319109, 1.39461, -32.5873, -4.93983, -102.986, 0, 0, 0, 0, 0, 0, -41.6334, -4.712, -100.865, 0, 0, 0, 0, 0, 0, -46.381, -4.47723, -99.9369, 1.76731, -0.395488, -0.332947, -1.76731, 0.395488, 0.332947, -48.5051, -4.01378, -99.6217, 1.47411, -0.793471, -0.42971, -1.47411, 0.793471, 0.42971, -52.9601, -1.59774, -98.743, 1.40203, -0.0544708, -0.311745, -1.40203, 0.0544708, 0.311745, -57.3469, -0.190034, -97.9515, 1.23469, 0.514086, -0.296593, -1.23469, -0.514086, 0.296593, -61.54, -0.983026, -97.2347, 1.78854, 0.324845, -0.419327, -1.78854, -0.324845, 0.419327, -65.8922, -3.47315, -96.0933, 4.19576, 0.234449, -0.89743, -4.19576, -0.234449, 0.89743, -72.3135, -4.084, -94.5145, 1.25638, 0.000484467, 10.8308, -1.25638, -0.000484467, -10.8308, -85.2469, -4.12423, -100.301, -2.00005, 0.315476, 0.567215, 2.00005, -0.315476, -0.567215, -79.6224, -4.49219, -111.463, -7.05647, 0.0288595, -2.48302, 6.90189, -0.0282273, 2.42863, -62.2289, -4.22628, -112.062, 0.259935, -0.461171, -3.92209, -0.738754, 1.31068, 11.1469, -57.1626, -4.54992, -98.6082, 2.09652, -0.278773, -0.0627518, -2.09652, 0.278773, 0.0627518, -73.0278, -2.4152, -85.6188, 2.88116, -0.17606, -0.0584183, -2.88116, 0.17606, 0.0584183, -83.2919, -2.37169, -84.7517, 3.23965, -0.202814, -1.03859, -3.23965, 0.202814, 1.03859, -101.697, -1.14444, -83.4727, 2.30534, -0.119607, -2.03248, -2.30534, 0.119607, 2.03248, -117.54, 0.480612, -77.5978, 1.62395, -0.460591, -1.66295, -1.62395, 0.460591, 1.66295, -128.78, 2.73801, -72.081, 0.623291, -0.0807109, -1.60843, -0.623291, 0.0807109, 1.60843, -142.737, 4.67136, -61.0967, -0.62944, -0.367424, -3.50014, 0.62944, 0.367424, 3.50014, -144.324, 4.46733, -50.0448, -1.81136, -0.102165, -1.03172, 1.81136, 0.102165, 1.03172, -137.273, 4.46672, -42.9261, -0.912231, -0.160881, -0.155205, 0.912231, 0.160881, 0.155205, -130.732, 4.37322, -42.3592, -1.12225, 0.309475, -0.159954, 1.12225, -0.309475, 0.159954, -127.167, 4.13784, -41.615, -1.44321, 0.289954, -0.16938, 1.44321, -0.289954, 0.16938, -123.841, 2.59092, -41.3764, -1.71183, 0.232457, -0.163383, 1.71183, -0.232457, 0.163383, -119.037, 2.92625, -40.5647, -1.65579, 0.0589757, -0.114311, 1.65579, -0.0589757, 0.114311, -115.158, 1.3437, -40.4409, -1.32726, 0.0452385, -0.0909462, 1.32726, -0.0452385, 0.0909462, -109.915, 2.63164, -39.7556, -1.40851, 0.0955319, -0.112408, 1.40851, -0.0955319, 0.112408, -106.253, 0.993988, -39.5967, -1.74428, 0.116143, -0.0901184, 1.74428, -0.116143, 0.0901184, -98.305, -0.669029, -38.2801, -1.98921, -1.76747, 0.459106, 1.98921, 1.76747, -0.459106, -87.2684, 1.03817, -38.1925, 0, 0, 0, 0, 0, 0, -80.2635, 2.10998, -38.466),
-"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+"points": PackedVector3Array(0.543398, -0.103395, 1.65241, -0.543398, 0.103395, -1.65241, 12.619165, 5.28308, -55.2298, -0.833012, -0.217682, 2.2701, 0.833012, 0.217682, -2.2701, 11.203158, 6.35417, -65.429146, 0.152164, 0.0198116, 0.82222, -0.152164, -0.0198116, -0.82222, 8.778578, 5.875442, -82.49523, 0.709167, -0.00765228, 0.797897, -0.709167, 0.00765228, -0.797897, 1.66464, 3.8820317, -92.5504, 1.86497, 0.492211, 1.35976, -1.86497, -0.492211, -1.35976, -5.43053, -0.176876, -98.7249, 3.65234, 0.403153, 0.595093, -3.65234, -0.403153, -0.595093, -14.2107, -2.83686, -102.669, 2.41666, 0.162499, -0.433556, -2.41666, -0.162499, 0.433556, -23.386795, -3.81825, -104.53462, 2.69847, 0.0319109, -1.39461, -2.69847, -0.0319109, 1.39461, -35.416637, -4.1074023, -106.74143, 0, 0, 0, 0, 0, 0, -44.87487, -4.9429073, -101.41782, 1.47411, -0.793471, -0.42971, -1.47411, 0.793471, 0.42971, -52.9601, -1.59774, -98.743, 1.40203, -0.0544708, -0.311745, -1.40203, 0.0544708, 0.311745, -57.3469, -0.190034, -97.9515, 1.23469, 0.514086, -0.296593, -1.23469, -0.514086, 0.296593, -61.54, -0.983026, -97.2347, 1.78854, 0.324845, -0.419327, -1.78854, -0.324845, 0.419327, -65.8922, -3.47315, -96.0933, 4.19576, 0.234449, -0.89743, -4.19576, -0.234449, 0.89743, -72.3135, -4.084, -94.5145, 1.25638, 0.000484467, 10.8308, -1.25638, -0.000484467, -10.8308, -85.2469, -4.12423, -100.301, -2.00005, 0.315476, 0.567215, 2.00005, -0.315476, -0.567215, -79.6224, -4.49219, -111.463, -7.05647, 0.0288595, -2.48302, 6.90189, -0.0282273, 2.42863, -62.2289, -4.22628, -112.062, 0.259935, -0.461171, -3.92209, -0.738754, 1.31068, 11.1469, -57.1626, -4.54992, -98.6082, 2.09652, -0.278773, -0.0627518, -2.09652, 0.278773, 0.0627518, -73.0278, -2.4152, -85.6188, 2.88116, -0.17606, -0.0584183, -2.88116, 0.17606, 0.0584183, -83.2919, -2.37169, -84.7517, 3.23965, -0.202814, -1.03859, -3.23965, 0.202814, 1.03859, -101.697, -1.14444, -83.4727, 2.30534, -0.119607, -2.03248, -2.30534, 0.119607, 2.03248, -117.54, 0.480612, -77.5978, 1.62395, -0.460591, -1.66295, -1.62395, 0.460591, 1.66295, -124.85077, 2.512766, -71.086235, 0.623291, -0.0807109, -1.60843, -0.623291, 0.0807109, 1.60843, -118.16408, 4.67136, -64.285, -0.62944, -0.367424, -3.50014, 0.62944, 0.367424, 3.50014, -114.23416, 7.481776, -57.652596, -1.71183, 0.232457, -0.163383, 1.71183, -0.232457, 0.163383, -119.037, 4.493341, -40.5647, -1.65579, 0.0589757, -0.114311, 1.65579, -0.0589757, 0.114311, -115.158, 1.3437, -40.4409, -1.32726, 0.0452385, -0.0909462, 1.32726, -0.0452385, 0.0909462, -108.18328, 2.63164, -39.930756, -1.40851, 0.0955319, -0.112408, 1.40851, -0.0955319, 0.112408, -106.253, 0.993988, -39.5967, -1.74428, 0.116143, -0.0901184, 1.74428, -0.116143, 0.0901184, -98.305, -0.669029, -38.2801, -1.98921, -1.76747, 0.459106, 1.98921, 1.76747, -0.459106, -87.2684, 1.03817, -38.1925, 0, 0, 0, 0, 0, 0, -80.2635, 2.10998, -38.466),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
 }
-point_count = 40
+point_count = 32
 
 [sub_resource type="TorusMesh" id="TorusMesh_jqadq"]
 inner_radius = 3.5
@@ -115,30 +114,17 @@ data = PackedVector3Array(-2, 0.5, 2, 2, -0.5, 2, -2, -0.5, 2, -2, 0.5, -2, -2, 
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_e2cnd"]
 data = PackedVector3Array(-2, 1, 2, 2, -1, 2, -2, -1, 2, -2, 1, -2, -2, -1, -2, 2, -1, -2, -2, 1, 2, -2, 1, -2, 2, -1, 2, -2, 1, -2, 2, -1, -2, 2, -1, 2, -2, 1, -2, -2, 1, 2, -2, -1, -2, -2, 1, 2, -2, -1, 2, -2, -1, -2, -2, -1, 2, 2, -1, 2, -2, -1, -2, 2, -1, 2, 2, -1, -2, -2, -1, -2)
 
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_8ool4"]
-data = PackedVector3Array(-2, 0.5, 2, 2, -0.5, 2, -2, -0.5, 2, -2, 0.5, -2, -2, -0.5, -2, 2, -0.5, -2, -2, 0.5, 2, -2, 0.5, -2, 2, -0.5, 2, -2, 0.5, -2, 2, -0.5, -2, 2, -0.5, 2, -2, 0.5, -2, -2, 0.5, 2, -2, -0.5, -2, -2, 0.5, 2, -2, -0.5, 2, -2, -0.5, -2, -2, -0.5, 2, 2, -0.5, 2, -2, -0.5, -2, 2, -0.5, 2, 2, -0.5, -2, -2, -0.5, -2)
+[sub_resource type="BoxMesh" id="BoxMesh_cqrsq"]
+size = Vector3(7.218872, 1, 6.4484863)
 
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_ru3pl"]
-data = PackedVector3Array(-2, 1, 2, 2, -1, 2, -2, -1, 2, -2, 1, -2, -2, -1, -2, 2, -1, -2, -2, 1, 2, -2, 1, -2, 2, -1, 2, -2, 1, -2, 2, -1, -2, 2, -1, 2, -2, 1, -2, -2, 1, 2, -2, -1, -2, -2, 1, 2, -2, -1, 2, -2, -1, -2, -2, -1, 2, 2, -1, 2, -2, -1, -2, 2, -1, 2, 2, -1, -2, -2, -1, -2)
+[sub_resource type="BoxShape3D" id="BoxShape3D_yp4mk"]
 
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_stwys"]
-data = PackedVector3Array(-2, 0.5, 2, 2, -0.5, 2, -2, -0.5, 2, -2, 0.5, -2, -2, -0.5, -2, 2, -0.5, -2, -2, 0.5, 2, -2, 0.5, -2, 2, -0.5, 2, -2, 0.5, -2, 2, -0.5, -2, 2, -0.5, 2, -2, 0.5, -2, -2, 0.5, 2, -2, -0.5, -2, -2, 0.5, 2, -2, -0.5, 2, -2, -0.5, -2, -2, -0.5, 2, 2, -0.5, 2, -2, -0.5, -2, 2, -0.5, 2, 2, -0.5, -2, -2, -0.5, -2)
+[node name="TownScene" type="Node3D" unique_id=1354947359]
 
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_04800"]
-data = PackedVector3Array(-2, 1, 2, 2, -1, 2, -2, -1, 2, -2, 1, -2, -2, -1, -2, 2, -1, -2, -2, 1, 2, -2, 1, -2, 2, -1, 2, -2, 1, -2, 2, -1, -2, 2, -1, 2, -2, 1, -2, -2, 1, 2, -2, -1, -2, -2, 1, 2, -2, -1, 2, -2, -1, -2, -2, -1, 2, 2, -1, 2, -2, -1, -2, 2, -1, 2, 2, -1, -2, -2, -1, -2)
-
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_248tl"]
-data = PackedVector3Array(-2, 0.5, 2, 2, -0.5, 2, -2, -0.5, 2, -2, 0.5, -2, -2, -0.5, -2, 2, -0.5, -2, -2, 0.5, 2, -2, 0.5, -2, 2, -0.5, 2, -2, 0.5, -2, 2, -0.5, -2, 2, -0.5, 2, -2, 0.5, -2, -2, 0.5, 2, -2, -0.5, -2, -2, 0.5, 2, -2, -0.5, 2, -2, -0.5, -2, -2, -0.5, 2, 2, -0.5, 2, -2, -0.5, -2, 2, -0.5, 2, 2, -0.5, -2, -2, -0.5, -2)
-
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_nhcrh"]
-data = PackedVector3Array(-2, 1, 2, 2, -1, 2, -2, -1, 2, -2, 1, -2, -2, -1, -2, 2, -1, -2, -2, 1, 2, -2, 1, -2, 2, -1, 2, -2, 1, -2, 2, -1, -2, 2, -1, 2, -2, 1, -2, -2, 1, 2, -2, -1, -2, -2, 1, 2, -2, -1, 2, -2, -1, -2, -2, -1, 2, 2, -1, 2, -2, -1, -2, 2, -1, 2, 2, -1, -2, -2, -1, -2)
-
-[node name="TownScene" type="Node3D"]
-
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1369850062]
 environment = SubResource("Environment_dauhq")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1452493755]
 transform = Transform3D(0.506501, -0.706305, -0.494561, -4.63342e-08, -0.573577, 0.819152, -0.862239, -0.414901, -0.290517, 11.0084, 12.3453, -31.3148)
 light_energy = 1.45
 shadow_enabled = true
@@ -147,12 +133,13 @@ shadow_blur = 1.5
 directional_shadow_mode = 0
 directional_shadow_max_distance = 80.0
 
-[node name="TruckTown" parent="." instance=ExtResource("1_x0dmm")]
+[node name="TruckTown" parent="." unique_id=1897768004 instance=ExtResource("1_x0dmm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01199913, 0.042990685, -0.039843082)
 
-[node name="InstancePos" type="Marker3D" parent="."]
-transform = Transform3D(1.31134e-07, 0, -1, 0, 1, 0, 1, 0, 1.31134e-07, 8, 3.36405, -16)
+[node name="InstancePos" type="Marker3D" parent="." unique_id=221695280]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.7664356, 3.36405, -16)
 
-[node name="Spedometer" type="Button" parent="."]
+[node name="Spedometer" type="Button" parent="." unique_id=1288459647]
 custom_minimum_size = Vector2(140, 40)
 anchors_preset = 3
 anchor_left = 1.0
@@ -173,21 +160,21 @@ shortcut_in_tooltip = false
 text = "Speed: ???"
 script = ExtResource("2")
 
-[node name="Back" type="Button" parent="."]
+[node name="Back" type="Button" parent="." unique_id=635119369]
 offset_left = 24.0
 offset_top = 24.0
 offset_right = 92.0
 offset_bottom = 56.0
 text = "« Back"
 
-[node name="TouchTurnLeft" type="Control" parent="."]
+[node name="TouchTurnLeft" type="Control" parent="." unique_id=564463447]
 layout_mode = 3
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
 grow_vertical = 2
 
-[node name="TurnLeft" type="TouchScreenButton" parent="TouchTurnLeft"]
+[node name="TurnLeft" type="TouchScreenButton" parent="TouchTurnLeft" unique_id=1603729665]
 modulate = Color(1, 1, 1, 0)
 position = Vector2(0, -256)
 scale = Vector2(2.5, 4)
@@ -197,7 +184,7 @@ passby_press = true
 action = "turn_left"
 visibility_mode = 1
 
-[node name="TouchReverse" type="Control" parent="."]
+[node name="TouchReverse" type="Control" parent="." unique_id=805333335]
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
@@ -207,7 +194,7 @@ anchor_bottom = 0.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Reverse" type="TouchScreenButton" parent="TouchReverse"]
+[node name="Reverse" type="TouchScreenButton" parent="TouchReverse" unique_id=1052531440]
 modulate = Color(1, 1, 1, 0)
 position = Vector2(-256, -256)
 scale = Vector2(4, 4)
@@ -217,7 +204,7 @@ passby_press = true
 action = "reverse"
 visibility_mode = 1
 
-[node name="TouchTurnRight" type="Control" parent="."]
+[node name="TouchTurnRight" type="Control" parent="." unique_id=1925627207]
 layout_mode = 3
 anchors_preset = 6
 anchor_left = 1.0
@@ -227,7 +214,7 @@ anchor_bottom = 0.5
 grow_horizontal = 0
 grow_vertical = 2
 
-[node name="TurnRight" type="TouchScreenButton" parent="TouchTurnRight"]
+[node name="TurnRight" type="TouchScreenButton" parent="TouchTurnRight" unique_id=1091059700]
 modulate = Color(1, 1, 1, 0)
 position = Vector2(-320, -256)
 scale = Vector2(2.5, 4)
@@ -237,61 +224,62 @@ passby_press = true
 action = "turn_right"
 visibility_mode = 1
 
-[node name="Ground" type="MeshInstance3D" parent="."]
+[node name="Ground" type="MeshInstance3D" parent="." unique_id=1061977213]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29, -5.86, 2064.6)
 cast_shadow = 0
 mesh = SubResource("BoxMesh_x3c0g")
 surface_material_override/0 = SubResource("StandardMaterial3D_0ud3l")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Ground"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Ground" unique_id=729605172]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground/StaticBody3D" unique_id=98584285]
 shape = SubResource("ConcavePolygonShape3D_gearx")
 
-[node name="Ground2" type="MeshInstance3D" parent="."]
+[node name="Ground2" type="MeshInstance3D" parent="." unique_id=383631274]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29, -5.86, -2125.13)
 cast_shadow = 0
 mesh = SubResource("BoxMesh_x3c0g")
 surface_material_override/0 = SubResource("StandardMaterial3D_0ud3l")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Ground2"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Ground2" unique_id=736958198]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground2/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground2/StaticBody3D" unique_id=1266972441]
 shape = SubResource("ConcavePolygonShape3D_g7q2f")
 
-[node name="Ground3" type="MeshInstance3D" parent="."]
+[node name="Ground3" type="MeshInstance3D" parent="." unique_id=1779260388]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1082.19, -5.86, -30.267)
 cast_shadow = 0
 mesh = SubResource("BoxMesh_n528d")
 surface_material_override/0 = SubResource("StandardMaterial3D_aijyr")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Ground3"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Ground3" unique_id=21435024]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground3/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground3/StaticBody3D" unique_id=136942163]
 shape = SubResource("ConcavePolygonShape3D_mb5rx")
 
-[node name="Ground4" type="MeshInstance3D" parent="."]
+[node name="Ground4" type="MeshInstance3D" parent="." unique_id=239966653]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1027.31, -5.86, -30.248)
 cast_shadow = 0
 mesh = SubResource("BoxMesh_n528d")
 surface_material_override/0 = SubResource("StandardMaterial3D_aijyr")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Ground4"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Ground4" unique_id=837087176]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground4/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground4/StaticBody3D" unique_id=278065245]
 shape = SubResource("ConcavePolygonShape3D_3wmyg")
 
-[node name="Racetrack" type="CSGPolygon3D" parent="."]
+[node name="Racetrack" type="CSGPolygon3D" parent="." unique_id=2052821080]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.225899, 0)
 calculate_tangents = false
 use_collision = true
-polygon = PackedVector2Array(-1.5, 1, -1.4, 1, -1.3, 0.9, -1.2, 0.9, 2.2, 0.9, 2.3, 0.9, 2.4, 1, 2.5, 1, 2.4, 0.9, 2, 0.1, 2, 0, 1.9, -0.1, -0.9, -0.1, -1, 0, -1, 0.1, -1.4, 0.9)
+polygon = PackedVector2Array(-1.5, 1.8, -1.4, 1.25, -1.3, 0.9, -1.2, 0.9, 2.2, 0.9, 2.3, 0.9, 2.4, 1.25, 2.5, 1.8, 2.4, 0.9, 2, 0.1, 2, 0, 1.9, -0.1, -0.9, -0.1, -1, 0, -1, 0.1, -1.4, 0.9)
 mode = 2
 path_node = NodePath("Path3D")
 path_interval_type = 0
-path_interval = 0.5
-path_simplify_angle = 2.0
+path_interval = 1.0
+path_simplify_angle = 0.0
 path_rotation = 1
+path_rotation_accurate = false
 path_local = true
 path_continuous_u = true
 path_u_distance = 20.0
@@ -299,125 +287,157 @@ path_joined = false
 smooth_faces = true
 material = ExtResource("5_83ty7")
 
-[node name="Path3D" type="Path3D" parent="Racetrack"]
+[node name="Path3D" type="Path3D" parent="Racetrack" unique_id=1396848764]
 curve = SubResource("Curve3D_6vskq")
 
-[node name="HugeTire" type="MeshInstance3D" parent="Racetrack"]
-transform = Transform3D(-4.29291e-08, 0.982104, 0.188341, -1, -4.37114e-08, -6.16922e-16, 8.23266e-09, -0.188341, 0.982104, -43, -2.7741, -101.158)
+[node name="HugeTire2" type="MeshInstance3D" parent="Racetrack" unique_id=311119867]
+transform = Transform3D(-4.2929113e-08, 0.98210394, 0.18834099, -1, -4.37114e-08, 1.8923004e-14, 8.2326626e-09, -0.18834099, 0.98210394, -12.180391, 0.7981379, -102.7454)
 mesh = SubResource("TorusMesh_jqadq")
 skeleton = NodePath("../..")
 surface_material_override/0 = SubResource("StandardMaterial3D_5qgna")
 metadata/_edit_group_ = true
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/HugeTire"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/HugeTire2" unique_id=2115750282]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/HugeTire/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/HugeTire2/StaticBody3D" unique_id=1746191175]
 shape = SubResource("ConcavePolygonShape3D_smisc")
 
-[node name="Ramp" type="MeshInstance3D" parent="Racetrack"]
-transform = Transform3D(0.984808, 0, 0.173648, 0, 1, 0, -0.173648, 0, 0.984808, -36, -4.13, -106.8)
+[node name="HugeTire3" type="MeshInstance3D" parent="Racetrack" unique_id=1858933237]
+transform = Transform3D(2.1829951e-09, -0.04994154, -0.99875236, -1, -4.37114e-08, 1.798665e-14, -4.365684e-08, 0.99875236, -0.04994154, 12.235757, 9.388841, -59.010162)
+mesh = SubResource("TorusMesh_jqadq")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_5qgna")
+metadata/_edit_group_ = true
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/HugeTire3" unique_id=1925817700]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/HugeTire3/StaticBody3D" unique_id=1040973905]
+shape = SubResource("ConcavePolygonShape3D_smisc")
+
+[node name="HugeTire4" type="MeshInstance3D" parent="Racetrack" unique_id=601114296]
+transform = Transform3D(-2.2757915e-08, 0.5206404, -0.06751719, -0.525, -2.2948479e-08, 1.1056158e-14, -2.951259e-09, 0.06751719, 0.5206404, 7.4074135, 9.388841, -41.47939)
+mesh = SubResource("TorusMesh_jqadq")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_5qgna")
+metadata/_edit_group_ = true
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/HugeTire4" unique_id=1955363727]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/HugeTire4/StaticBody3D" unique_id=742897345]
+shape = SubResource("ConcavePolygonShape3D_smisc")
+
+[node name="HugeTire5" type="MeshInstance3D" parent="Racetrack" unique_id=76730294]
+transform = Transform3D(-2.2757915e-08, 0.5206404, -0.06751719, -0.525, -2.2948479e-08, 1.1056158e-14, -2.951259e-09, 0.06751719, 0.5206404, 6.516572, 9.388841, -41.47939)
+mesh = SubResource("TorusMesh_jqadq")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_5qgna")
+metadata/_edit_group_ = true
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/HugeTire5" unique_id=1283972410]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/HugeTire5/StaticBody3D" unique_id=321520933]
+shape = SubResource("ConcavePolygonShape3D_smisc")
+
+[node name="Ramp" type="MeshInstance3D" parent="Racetrack" unique_id=1437286154]
+transform = Transform3D(-0.023418795, -0.11970561, -0.9818015, 0.31337038, -0.055720683, -0.0608531, -0.021807285, -0.6721539, 0.17989619, -77.749855, -0.90365577, -86.88351)
 mesh = SubResource("PrismMesh_xglk4")
 surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
 metadata/_edit_group_ = true
 
-[node name="RampStart" type="MeshInstance3D" parent="Racetrack/Ramp"]
+[node name="RampStart" type="MeshInstance3D" parent="Racetrack/Ramp" unique_id=157287391]
 transform = Transform3D(1, 0, 1.49012e-08, 0, 1, 0, -1.49012e-08, 0, 1, 1, -0.5, 7.62939e-06)
 mesh = SubResource("PrismMesh_3jdtn")
 skeleton = NodePath("../..")
 surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp" unique_id=64710830]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp/StaticBody3D" unique_id=793359940]
 shape = SubResource("ConcavePolygonShape3D_ykfn8")
 
-[node name="Ramp2" type="MeshInstance3D" parent="Racetrack"]
-transform = Transform3D(0.984808, 0, 0.173648, 0, 1, 0, -0.173648, 0, 0.984808, -34.366, -4.13, -98.138)
+[node name="Ramp5" type="MeshInstance3D" parent="Racetrack" unique_id=487944859]
+transform = Transform3D(0.02089924, -0.06698802, -0.99299276, 0.31366512, -0.039063096, 0.072147965, -0.020059947, -0.68059677, 0.09359481, -92.70871, -0.47030783, -86.028435)
 mesh = SubResource("PrismMesh_xglk4")
 surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
 metadata/_edit_group_ = true
 
-[node name="RampStart" type="MeshInstance3D" parent="Racetrack/Ramp2"]
+[node name="RampStart" type="MeshInstance3D" parent="Racetrack/Ramp5" unique_id=1012590426]
 transform = Transform3D(1, 0, 1.49012e-08, 0, 1, 0, -1.49012e-08, 0, 1, 1, -0.5, 7.62939e-06)
 mesh = SubResource("PrismMesh_3jdtn")
 skeleton = NodePath("../..")
 surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp2/RampStart"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp5" unique_id=498211328]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp2/RampStart/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp5/StaticBody3D" unique_id=1146991284]
+shape = SubResource("ConcavePolygonShape3D_ykfn8")
+
+[node name="Ramp3" type="MeshInstance3D" parent="Racetrack" unique_id=1411952187]
+transform = Transform3D(0.019738872, 0.013620734, 0.9978366, 0.31337035, -0.055720687, -0.06085309, 0.0251868, 0.68259424, -0.02487865, -85.98377, -0.90365577, -83.59191)
+mesh = SubResource("PrismMesh_xglk4")
+surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
+metadata/_edit_group_ = true
+
+[node name="RampStart" type="MeshInstance3D" parent="Racetrack/Ramp3" unique_id=1339497212]
+transform = Transform3D(1, 0, 1.49012e-08, 0, 1, 0, -1.49012e-08, 0, 1, 1, -0.5, 7.62939e-06)
+mesh = SubResource("PrismMesh_3jdtn")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp3" unique_id=566456402]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp3/StaticBody3D" unique_id=1217311064]
+shape = SubResource("ConcavePolygonShape3D_ykfn8")
+
+[node name="Ramp4" type="MeshInstance3D" parent="Racetrack" unique_id=241388116]
+transform = Transform3D(-0.074345365, -0.17475274, -0.98180157, 0.99482673, -0.081343964, -0.0608531, -0.069229424, -0.98124635, 0.17989627, -73.95943, -1.893867, -113.74657)
+mesh = SubResource("PrismMesh_xglk4")
+surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
+metadata/_edit_group_ = true
+
+[node name="RampStart" type="MeshInstance3D" parent="Racetrack/Ramp4" unique_id=1411152618]
+transform = Transform3D(1, 0, 1.49012e-08, 0, 1, 0, -1.49012e-08, 0, 1, 1, -0.5, 7.62939e-06)
+mesh = SubResource("PrismMesh_3jdtn")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp4" unique_id=76193019]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp4/StaticBody3D" unique_id=2120709208]
+shape = SubResource("ConcavePolygonShape3D_ykfn8")
+
+[node name="Ramp2" type="MeshInstance3D" parent="Racetrack" unique_id=1893332080]
+transform = Transform3D(2.5255685, -0.1359275, -0.16362108, 0.15820862, 2.2772672, 0.0023839073, 0.5034852, -0.033743065, 0.82000303, -21.050228, -0.21849583, -104.67397)
+mesh = SubResource("PrismMesh_xglk4")
+surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
+metadata/_edit_group_ = true
+
+[node name="RampStart" type="MeshInstance3D" parent="Racetrack/Ramp2" unique_id=1954980490]
+transform = Transform3D(1, 0, 1.49012e-08, 0, 1, 0, -1.49012e-08, 0, 1, 1, -0.5, 7.62939e-06)
+mesh = SubResource("PrismMesh_3jdtn")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp2/RampStart" unique_id=990714313]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp2/RampStart/StaticBody3D" unique_id=239279424]
 shape = SubResource("ConcavePolygonShape3D_4aeas")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp2"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp2" unique_id=60569048]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp2/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp2/StaticBody3D" unique_id=1923733350]
 transform = Transform3D(1, 0, 1.49012e-08, 0, 1, 0, -1.49012e-08, 0, 1, 0, 0, 0)
 shape = SubResource("ConcavePolygonShape3D_e2cnd")
 
-[node name="Ramp3" type="MeshInstance3D" parent="Racetrack"]
-transform = Transform3D(0.984808, 0, 0.173648, 0, 1, 0, -0.173648, 0, 0.984808, -80.4018, -4.13, -101.536)
-mesh = SubResource("PrismMesh_xglk4")
-surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
-metadata/_edit_group_ = true
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=728076976]
+transform = Transform3D(1, 0, 0, 0, 0.3093267, 0, 0, 0, 1, 3.3736973, -1.3172321, 6.778772)
+material_override = ExtResource("5_83ty7")
+mesh = SubResource("BoxMesh_cqrsq")
 
-[node name="RampStart" type="MeshInstance3D" parent="Racetrack/Ramp3"]
-transform = Transform3D(1, 0, 1.49012e-08, 0, 1, 0, -1.49012e-08, 0, 1, 1, -0.5, 7.62939e-06)
-mesh = SubResource("PrismMesh_3jdtn")
-skeleton = NodePath("../..")
-surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=1373650099]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp3/RampStart"]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp3/RampStart/StaticBody3D"]
-shape = SubResource("ConcavePolygonShape3D_8ool4")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp3"]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp3/StaticBody3D"]
-shape = SubResource("ConcavePolygonShape3D_ru3pl")
-
-[node name="Ramp4" type="MeshInstance3D" parent="Racetrack"]
-transform = Transform3D(-0.984808, 0, -0.173648, 0, 1, 0, 0.173648, 0, -0.984808, -62.2203, -4.13, -104.798)
-mesh = SubResource("PrismMesh_xglk4")
-surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
-metadata/_edit_group_ = true
-
-[node name="RampStart" type="MeshInstance3D" parent="Racetrack/Ramp4"]
-transform = Transform3D(1, 0, 1.49012e-08, 0, 1, 0, -1.49012e-08, 0, 1, 1, -0.5, 7.62939e-06)
-mesh = SubResource("PrismMesh_3jdtn")
-skeleton = NodePath("../..")
-surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp4/RampStart"]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp4/RampStart/StaticBody3D"]
-shape = SubResource("ConcavePolygonShape3D_stwys")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp4"]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp4/StaticBody3D"]
-shape = SubResource("ConcavePolygonShape3D_04800")
-
-[node name="Ramp5" type="MeshInstance3D" parent="Racetrack"]
-transform = Transform3D(-0.984808, 0, -0.173648, 0, 1, 0, 0.173648, 0, -0.984808, -89.0271, -4.13, -100.015)
-mesh = SubResource("PrismMesh_xglk4")
-surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
-metadata/_edit_group_ = true
-
-[node name="RampStart" type="MeshInstance3D" parent="Racetrack/Ramp5"]
-transform = Transform3D(1, 0, 1.49012e-08, 0, 1, 0, -1.49012e-08, 0, 1, 1, -0.5, 7.62939e-06)
-mesh = SubResource("PrismMesh_3jdtn")
-skeleton = NodePath("../..")
-surface_material_override/0 = SubResource("StandardMaterial3D_kamav")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp5/RampStart"]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp5/RampStart/StaticBody3D"]
-shape = SubResource("ConcavePolygonShape3D_248tl")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="Racetrack/Ramp5"]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Racetrack/Ramp5/StaticBody3D"]
-shape = SubResource("ConcavePolygonShape3D_nhcrh")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D" unique_id=1698641771]
+transform = Transform3D(7.255, 0, 0, 0, 1.22, 0, 0, 0, 6.4, 0, 0, 0)
+shape = SubResource("BoxShape3D_yp4mk")
 
 [connection signal="pressed" from="Spedometer" to="Spedometer" method="_on_spedometer_pressed"]
