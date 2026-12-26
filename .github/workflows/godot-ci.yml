@@ -31,11 +31,15 @@ jobs: # Задачи, которые выполняются на сервере
        env:
          # передача секретного токена для доступа к API GitHub без ограничений на скачивание
          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+         
+     - name: Zip build # упаковка build/ в .zip
+       run: zip -r game-windows.zip build/
+       
      # создание релиза
      - name: Create release
-       uses: ncipollo/release-action@v1.18.0
+       uses: ncipollo/release-action@v1
        with:
          token: ${{ secrets.GH_TOKEN }} # токен с правами на создание релизов
          generateReleaseNotes: true # автоматическая генерация ченджлога из коммитов
-         artifacts: "archives/*.zip" # сохранение билда в .zip
+         artifacts: "game-windows.zip"
          tag: v1.0.${{ github.run_number }} # имя релизного тега
