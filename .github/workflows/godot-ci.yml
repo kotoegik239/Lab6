@@ -14,7 +14,7 @@ jobs: # Задачи, которые выполняются на сервере
    steps: # шаги
      - name: Checkout source code # клонируем репозиторий вместо того, чтобы делать чекаут (нужно чтобы репозиторий на реннере создался с SHA-256)
        run: |
-          git clone --branch ${{ github.ref_name }} https://x-access-token:${{ secrets.GITHUB_TOKEN }}@https://github.com{{ github.repository }}.git .
+          git clone --branch ${{ github.ref_name }} https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git .
      # Установка Godot, шаблонов экспорта и сборка проекта
      - name: Godot Export
        id: export
