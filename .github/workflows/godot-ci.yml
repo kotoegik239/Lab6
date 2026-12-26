@@ -21,9 +21,9 @@ jobs: # Задачи, которые выполняются на сервере
        uses: firebelley/godot-export@v7.0.0
        with:
         # ссылка на скачивание Godot под Linux для раннера
-        godot_executable_download_url: https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip
+        godot_executable_download_url: https://github.com/godotengine/godot/releases/download/${{ env.GODOT_VERSION }}-stable/Godot_v${{ env.GODOT_VERSION }}-stable_linux.x86_64.zip
         # ссылка на скачивание шаблонов экспорта
-        godot_export_templates_download_url: https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_export_templates.tpz
+        godot_export_templates_download_url: https://github.com/godotengine/godot/releases/download/${{ env.GODOT_VERSION }}-stable/Godot_v${{ env.GODOT_VERSION }}-stable_export_templates.tpz
         # Путь до файла проекта
         relative_project_path: ./3d_truck_town/truck_town
         # Включение кэширования
