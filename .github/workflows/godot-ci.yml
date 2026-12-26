@@ -1,5 +1,6 @@
 name: godot-ci # название воркфлоу
 on: # триггер запуска пайплайна
+ workflow_dispatch:
  push: # запускать при git push
    branches: [ main ] # если изменнения попали в ветку main
 env: # Настройки для пайплайна
