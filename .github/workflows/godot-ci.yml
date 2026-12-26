@@ -12,6 +12,8 @@ jobs: # Задачи, которые выполняются на сервере
      contents: write # на запись
    name: Export game # Имя задачи в GitHub Actions
    steps: # шаги
+     - name: Init SHA-256 repo # Инициализация папки с поддержкой SHA-256
+       run: git init --object-format=sha256
      # Клонирование репозитория внутрь ВМ раннера.
      - name: Checkout source code
        uses: actions/checkout@v4
