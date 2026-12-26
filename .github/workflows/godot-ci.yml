@@ -37,5 +37,5 @@ jobs: # Задачи, которые выполняются на сервере
        with:
          token: ${{ secrets.GH_TOKEN }} # токен с правами на создание релизов
          generateReleaseNotes: true # автоматическая генерация ченджлога из коммитов
-         tag: ${{ github.ref_name }} # имя релизного тега
-         artifacts: ${{ steps.export.outputs.archive_directory }}/* # путь к архиву с игрой, который сгенерировал прошлый шаг
+         artifacts: "archives/*.zip" # сохранение билда в .zip
+         tag: v1.0.${{ github.run_number }} # имя релизного тега
