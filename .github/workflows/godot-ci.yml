@@ -12,13 +12,9 @@ jobs: # Задачи, которые выполняются на сервере
      contents: write # на запись
    name: Export game # Имя задачи в GitHub Actions
    steps: # шаги
-     - name: Init SHA-256 repo # Инициализация папки с поддержкой SHA-256
-       run: git init --object-format=sha256
-     # Клонирование репозитория внутрь ВМ раннера.
-     - name: Checkout source code
-       uses: actions/checkout@v4
-       with:
-         fetch-depth: 0 # скачивание истории коммитов
+     - name: Checkout source code # клонируем репозиторий вместо того, чтобы делать чекаут (нужно чтобы репозиторий на реннере создался с SHA-256)
+       run: |
+          git clone --branch ${{ github.ref_name }} https://x-access-token:${{ secrets.GITHUB_TOKEN }}@https://github.com{{ github.repository }}.git .
      # Установка Godot, шаблонов экспорта и сборка проекта
      - name: Godot Export
        id: export
