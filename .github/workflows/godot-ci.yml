@@ -33,7 +33,7 @@ jobs: # Задачи, которые выполняются на сервере
          GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
          
      - name: Zip build # упаковка build/ в .zip
-       run: zip -j game-windows.zip 3d_truck_town/truck_town/build/
+       run: zip -j game-windows.zip "${{ steps.export.outputs.build_directory }}"/*/*
        
      # создание релиза
      - name: Create release
