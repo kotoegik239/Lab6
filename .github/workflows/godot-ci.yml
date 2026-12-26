@@ -1,0 +1,41 @@
+name: godot-ci # название воркфлоу
+on: # триггер запуска пайплайна
+ workflow_dispatch: # ручной запуск
+ push: # запускать при git push
+   branches: [ main ] # если изменнения попали в перечисленные ветки
+env: # Настройки для пайплайна
+ GODOT_VERSION: 4.8 # версия годота, которая будет скачана для сборки
+jobs: # Задачи, которые выполняются на сервере
+ export-game: # Имя задачи
+   runs-on: ubuntu-latest # ОС виртуальной машины GitHub
+   permissions: # разрешение
+     contents: write # на запись
+   name: Export game # Имя задачи в GitHub Actions
+   steps: # шаги
+     # Клонирование репозитория внутрь ВМ раннера.
+     - name: Checkout source code
+       uses: actions/checkout@v3
+     # Установка Godot, шаблонов экспорта и сборка проекта
+     - name: Godot Export
+       id: export
+       uses: firebelley/godot-export@v7.0.0
+       with:
+        # ссылка на скачивание Godot под Linux для раннера
+        godot_executable_download_url: https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip
+        # ссылка на скачивание шаблонов экспорта
+        godot_export_templates_download_url: https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_export_templates.tpz
+        # Путь до файла проекта
+        relative_project_path: ./3d_truck_town/truck_town
+        # Включение кэширования
+        cache: true
+       env:
+         # передача секретного токена для доступа к API GitHub без ограничений на скачивание
+         GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
+     # создание релиза
+     - name: Create release
+       uses: ncipollo/release-action@v1.18.0
+       with:
+         token: ${{ secrets.GH_TOKEN }} # токен с правами на создание релизов
+         generateReleaseNotes: true # автоматическая генерация ченджлога из коммитов
+         tag: ${{ github.ref_name }} # имя релизного тега
+         artifacts: ${{ steps.export.outputs.archive_directory }}/* # путь к архиву с игрой, который сгенерировал прошлый шаг
